@@ -14,4 +14,4 @@ Another word of project that has multiple files in.
 
 ## commit
 
-A way to save your file by making a new version of it.
+A way to save your file by making a new version of it.it also gets added into the history so that you don’t have to erase something from the code again.
