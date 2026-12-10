@@ -6,8 +6,12 @@ A software that keeps track of your history so you don't have to.Nicknamed versi
 
 ## Github
 
-
+GitHub is a website that allows people to sign up to do git things. It also allows users to make projects.
 
 ## Repo
 
+Another word of project that has multiple files in.
+
 ## commit
+
+A way to save your file by making a new version of it.
